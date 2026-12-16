@@ -8,7 +8,7 @@ public class Exercise1 {
         final int NCOLS = 5;
         Random rnd = new Random();
         int nums [][] = new int[NROWS][NCOLS];
-        int mitjana = 0;
+        float mitjana = 0;
 
         for (int i = 0; i< nums.length;i++){
             for (int j = 0;j<nums[i].length;j++){
