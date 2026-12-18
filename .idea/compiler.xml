@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="Conditional_prova" />
+        <module name="PlantillaGrafica" />
+        <module name="A1P1CaesarCipherProject" />
+        <module name="A1EP1ExamenProject" />
+        <module name="ProvaClasses" />
+        <module name="ClassesAbstractes" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

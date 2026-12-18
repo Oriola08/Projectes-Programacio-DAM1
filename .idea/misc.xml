@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/ProvaClasses/pom.xml" />
+        <option value="$PROJECT_DIR$/ClassesAbstractes/pom.xml" />
+        <option value="$PROJECT_DIR$/Conditional prova/pom.xml" />
+        <option value="$PROJECT_DIR$/Plantilla Grafica/pom.xml" />
+        <option value="$PROJECT_DIR$/A1EP1ExamenProject/A1EP1ExamenProject/pom.xml" />
+        <option value="$PROJECT_DIR$/A1P1CaesarCipherProject/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_26" default="true" project-jdk-name="26" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
